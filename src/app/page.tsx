@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#f7fbef] text-[#20351f]">
@@ -45,10 +47,13 @@ export default function Home() {
             <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:items-center">
               <PreviewCard label="사진">
                 <div className="relative h-32 overflow-hidden rounded-[6px] bg-[#b78952]">
-                  <div className="absolute bottom-6 left-7 h-16 w-24 rounded-[45%] bg-[#f2ead0] shadow-[24px_-16px_0_#f6f0dc]" />
-                  <div className="absolute right-9 top-8 h-12 w-12 rounded-full bg-[#f8f1dd]" />
-                  <div className="absolute right-12 top-12 h-2 w-2 rounded-full bg-[#181818]" />
-                  <div className="absolute right-6 top-5 h-14 w-8 rounded-full bg-[#f5edd9]" />
+                  <Image
+                    alt="머리띠를 한 골든 리트리버 사진"
+                    className="object-cover"
+                    fill
+                    sizes="(min-width: 640px) 180px, 100vw"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Golden_Retriever_Dog.jpg/363px-Golden_Retriever_Dog.jpg"
+                  />
                 </div>
               </PreviewCard>
               <Arrow />
