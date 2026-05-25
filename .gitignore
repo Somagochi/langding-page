@@ -1,0 +1,5 @@
+.env
+.symphony/
+symphony-workspaces/
+.superpowers/
+.worktrees/
